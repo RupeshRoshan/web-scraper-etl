@@ -1,0 +1,35 @@
+
+WEB SCRAPER ETL - SUMMARY REPORT
+=================================
+
+Total articles scraped: 30
+
+Dataset columns:
+['title', 'url']
+
+Missing values:
+title    0
+url      0
+
+Duplicate URLs:
+0
+
+Unique URLs:
+30
+
+Sample articles:
+
+1. Nvidia agrees to acquire Hugging Face for $13B
+   https://www.businessinsider.com/nvidia-in-talks-to-buy-hugging-face-13-billion-dollars-2026-8
+
+2. CEO fired developers to make room for AI. Developers create open source AI CEO
+   https://github.com/SenteLabsAI/OpenExecutive
+
+3. Pnpm 12.0
+   https://pnpm.io/blog/releases/12.0
+
+4. Mechanical Turk shutting down September 30
+   https://www.mturk.com/
+
+5. GLM-5.3-Flash
+   https://z.ai/blog/glm-5.3-flash
